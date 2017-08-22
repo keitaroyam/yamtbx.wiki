@@ -1,3 +1,5 @@
+The following describes how Polyhedra datasets can be processed using KAMO (documentation in [Japanese](https://github.com/keitaroyam/yamtbx/blob/master/doc/kamo-ja.md) / [English](https://github.com/keitaroyam/yamtbx/blob/master/doc/kamo-en.md)).
+
 ## References
 * Original paper
   * Abe *et al.* (2017) "Crystal Engineering of Self-Assembled Porous Protein Materials in Living Cells." *ACS Nano* doi: [10.1021/acsnano.6b06099](http://doi.org/10.1021/acsnano.6b06099)
@@ -6,7 +8,7 @@
   * Δ3-PhC in vivo [PDB: 5GQN](http://www.rcsb.org/pdb/explore/explore.do?structureId=5GQN)
 
 ## Raw data
-* Available in [Zenodo](https://zenodo.org/record/846473#.WZv8mNOLRBx). doi:[10.5281/zenodo.846473](https://doi.org/10.5281/zenodo.846473)
+* Available in [Zenodo](https://zenodo.org/record/846473#.WZv8mNOLRBx). doi: [10.5281/zenodo.846473](https://doi.org/10.5281/zenodo.846473)
 * EIGER X 9M detector, 5×5 μm<sup>2</sup> beam, 1 Å wavelength, 160.0 mm camera length
 * 5°/dataset, 1°/frame (shutterless)
 * 5GQM: 20 datasets collected manually from one cryoloop
