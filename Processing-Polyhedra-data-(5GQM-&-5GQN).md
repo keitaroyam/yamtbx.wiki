@@ -8,7 +8,7 @@ The following describes how Polyhedra datasets can be processed using KAMO (docu
   * Δ3-PhC in vivo [PDB: 5GQN](http://www.rcsb.org/pdb/explore/explore.do?structureId=5GQN)
 
 ## Raw data
-* Available in [Zenodo](https://zenodo.org/record/846473#.WZv8mNOLRBx). doi: [10.5281/zenodo.846473](https://doi.org/10.5281/zenodo.846473)
+* Available in [Zenodo](https://zenodo.org/record/846473). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.846473.svg)](https://doi.org/10.5281/zenodo.846473)
 * EIGER X 9M detector, 5×5 μm<sup>2</sup> beam, 1 Å wavelength, 160.0 mm camera length
 * 5°/dataset, 1°/frame (shutterless)
 * 5GQM: 20 datasets collected manually from one cryoloop
