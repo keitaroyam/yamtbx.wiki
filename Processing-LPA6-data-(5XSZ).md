@@ -38,7 +38,7 @@ As P222 symmetry was the most frequent one except P1, P222 was assumed and the X
 
 To remove outliers having extremely different unit cell parameters, filter_cell.R was used and 49 datasets were removed.
 
-Next, several clustering procedures were tested including BLEND, CC of intensity, and CC of normalized intensity (|E|<sup>2</sup>). A subcluster (the second largest cluster) in clustering result by CC(|E|<sup>2</sup>) was found to be the best result (having the largest overall CC<sub>1/2</sub>):
+Next, several clustering procedures were tested including BLEND, CC of intensity, and CC of normalized intensity (|E|<sup>2</sup>). A subcluster (the second largest cluster) in clustering result by CC(|E|<sup>2</sup>) was found to be the best result (having the largest overall CC<sub>1/2</sub>). This result consisted of 241 datasets and was found in ccc\_3.2A\_framecc_b3/cluster\_0309/run\_03:
 ```
  SUBSET OF INTENSITY DATA WITH SIGNAL/NOISE >= -3.0 AS FUNCTION OF RESOLUTION
  RESOLUTION     NUMBER OF REFLECTIONS    COMPLETENESS R-FACTOR  R-FACTOR COMPARED I/SIGMA   R-meas  CC(1/2)  Anomal  SigAno   Nano
