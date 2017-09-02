@@ -20,7 +20,7 @@ The following describes how Polyhedra datasets can be processed using KAMO (docu
 ## How data were processed in the original paper
 
 ### Processing of individual datasets
-GUI command 'kamo' was used by default parameters, that is, XDS (ver. Oct 15, 2015) was used for integration and no prior crystal information was employed.
+GUI command 'kamo' was used by default parameters, that is, XDS (ver. Oct 15, 2015) was used for integration and no prior crystal information was employed. Note that flatfield correction was not applied to these images and you need [a modified version of eiger2cbf](https://github.com/keitaroyam/eiger2cbf) that applies the correction or something equivalent.
 
 All 20 datasets of 5GQM were processed, while 155 out of 184 datasets of 5GQN were processed.
 
