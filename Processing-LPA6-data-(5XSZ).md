@@ -14,7 +14,6 @@ The following describes how LPA<sub>6</sub> datasets can be processed using KAMO
 
 ## How data were processed in the original paper
 
-### Processing of individual datasets
 GUI command 'kamo' was used by default parameters, that is, XDS (ver. May 1, 2016  BUILT=20160617) was used for integration and no prior crystal information was employed. Note that flatfield correction was not applied to these images and you need [a modified version of eiger2cbf](https://github.com/keitaroyam/eiger2cbf) that applies the correction or something equivalent.
 
 359 out of 378 datasets were indexed and integrated, and 350 datasets belonged to the largest group of consistent unit cells:
