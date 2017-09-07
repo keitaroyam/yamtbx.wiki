@@ -9,14 +9,14 @@ The following describes how LPA<sub>6</sub> datasets can be processed using KAMO
 * Will be available in Zenodo soon
 * EIGER X 9M detector, mostly 15×9 μm<sup>2</sup> beam, 1 Å wavelength, 260 or 300 mm camera length
 * 4° or 6°/dataset, 1°/frame (shutterless)
-* 378 datasets collected manually from 43 cryoloops
+* 397 datasets collected manually from 44 cryoloops
 * <i>P</i>2<sub>1</sub>2<sub>1</sub>2<sub>1</sub>; a= 55.9, b= 65.0, c= 160.7 Å
 
 ## How data were processed in the original paper
 
 GUI command 'kamo' was used by default parameters, that is, XDS (ver. May 1, 2016  BUILT=20160617) was used for integration and no prior crystal information was employed. Note that flatfield correction was not applied to these images and you need [a modified version of eiger2cbf](https://github.com/keitaroyam/eiger2cbf) that applies the correction or something equivalent.
 
-359 out of 378 datasets were indexed and integrated, and 350 datasets belonged to the largest group of consistent unit cells:
+359 out of 397 datasets were indexed and integrated, and 350 datasets belonged to the largest group of consistent unit cells:
 ```
 [ 1] 350 members:
  Averaged P1 Cell= 55.89 64.95 160.55 90.51 90.52 90.43
