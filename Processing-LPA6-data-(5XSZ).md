@@ -6,7 +6,7 @@ The following describes how LPA<sub>6</sub> datasets can be processed using KAMO
 
 
 ## Raw data
-* Will be available in Zenodo soon
+* Available in [Zenodo](https://zenodo.org/record/887440). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.887440.svg)](https://doi.org/10.5281/zenodo.887440) 
 * EIGER X 9M detector, mostly 15×9 μm<sup>2</sup> beam, 1 Å wavelength, 260 or 300 mm camera length
 * 4° or 6°/dataset, 1°/frame (shutterless)
 * 397 datasets collected manually from 44 cryoloops
