@@ -6,7 +6,7 @@ The following describes how endothelin ET<sub>B</sub> receptor+bonsentan dataset
  [5XPR](http://www.rcsb.org/pdb/explore/explore.do?structureId=5XPR)
 
 ## Raw data
-* Will be available in Zenodo.
+* Available in [Zenodo](https://zenodo.org/record/897676). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.897676.svg)](https://doi.org/10.5281/zenodo.897676)
 * MX225HS CCD detector (2x2 binning), 18×10 μm<sup>2</sup> beam, 1 Å wavelength, 250.0 mm camera length
 * 10°/dataset, 0.2°/frame (shutterless)
 * 16 datasets collected automatically (ZOO system) from 2 cryoloops
