@@ -23,5 +23,7 @@ The following describes how triose-phosphate/phosphate translocator (TPT) datase
 ## How data were processed in the original paper
 
 ### Processing of individual datasets
+GUI command 'kamo' was used by following parameters: `unit_cell="41 106 165 90 90 90" space_group="p222" auto_frame_exclude_spot_based=true` for 5Y78 and `unit_cell="106 165 41 90 90 90" space_group="P21212"` for 5Y79. XDS versions used were May 1, 2016  BUILT=20160617 (5Y78) and Oct 15, 2015 (5Y79). 598 (5Y78) and 250 (5Y79) datasets were processed and prepared for merging.
 
 ### Merging
+Hierarchical clustering was performed using CC at 2.5 Å (5Y78) or BLEND (5Y79) and second-largest clusters were used. Outlier rejection was performed based on frame-CC, and `em.b+bfactor` (5Y78) or `em.b` (5Y79). For 5Y78, kamo.multi\_merge was executed at 1.9 Å resolution and the selected result was re-scaled at 2.1 Å manually.
