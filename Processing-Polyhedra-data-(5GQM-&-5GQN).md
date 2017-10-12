@@ -50,6 +50,7 @@ kamo.auto_multi_merge \
   merge.anomalous=false \
   batch.engine=sge \
   merge.batch.par_run=merging \
+  merge.batch.engine=sge
 ```
 This script performed resolution of indexing ambiguity using 2oh6 data, hierarchical clustering based on intensity correlation, and merging with outlier rejections for each cluster with expected completeness>90% and redundancy>2, and repeat the procedure by cutting resolution (starting from 1.4 Å).
 
