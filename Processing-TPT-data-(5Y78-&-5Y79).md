@@ -8,7 +8,7 @@ The following describes how triose-phosphate/phosphate translocator (TPT) datase
   * 3-PGA-bound at 2.2 Å [PDB: 5Y79](http://www.rcsb.org/pdb/explore/explore.do?structureId=5Y79)
 
 ## Raw data
-* Will be available in SBGrid Data Bank
+* Available in SBGrid Data Bank under [CC0](https://creativecommons.org/share-your-work/public-domain/cc0)
   * [ID 511](https://data.sbgrid.org/dataset/511/) (P<sub>i</sub>-bound, 5Y78) doi: [10.15785/SBGRID/511](https://doi.org/10.15785/SBGRID/511)
   * [ID 512](https://data.sbgrid.org/dataset/512/) (3-PGA-bound, 5Y79) doi: [10.15785/SBGRID/512](https://doi.org/10.15785/SBGRID/512)
 * Collected on BL32XU, SPring-8 using 1 Å wavelength and 10-20×2-10 μm<sup>2</sup> beam
