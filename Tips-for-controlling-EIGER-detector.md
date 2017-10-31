@@ -19,3 +19,23 @@ h = h5py.File("foo_master.h5", "r")
 pm_in_h5 = h["/entry/instrument/detector/detectorSpecific/pixel_mask"][:]
 print numpy.all(pm==pm_in_h5) # True
 ```
+
+### Update pixel mask
+```python
+import eigerclient
+from base64 import b64encode
+
+e = eigerclient.DEigerClient(host=eiger_host)
+
+pm = ... # Prepare somehow
+
+new_conf = {
+'__darray__': (1,0,0),
+'type': pm.dtype.str,
+'shape': pm.shape,
+'filters': ['base64'],
+'data': b64encode(pm.data) }
+
+e.setDetectorConfig("pixel_mask", new_conf)
+```
+After this, pixel\_mask is kept on EIGER system. It was kept after rebooting DCU. Probably firmware update will revert this.
