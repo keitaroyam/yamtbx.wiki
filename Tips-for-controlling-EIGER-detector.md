@@ -1,3 +1,5 @@
+May be specific for EIGER X 9M (at BL32XU, SPring-8)..
+
 ## Changing ROI mode
 
 EIGER 9M (and 16M) have function to use 4M ROI. To enable 4M ROI,
