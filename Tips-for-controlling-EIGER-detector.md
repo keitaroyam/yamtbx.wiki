@@ -20,11 +20,10 @@ pm_in_h5 = h["/entry/instrument/detector/detectorSpecific/pixel_mask"][:]
 print numpy.all(pm==pm_in_h5) # True
 ```
 
-### Update pixel mask
+### Update pixel\_mask
 ```python
 import eigerclient
 from base64 import b64encode
-
 e = eigerclient.DEigerClient(host=eiger_host)
 
 pm = ... # Prepare somehow
