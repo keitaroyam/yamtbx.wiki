@@ -1,3 +1,14 @@
+## Changing ROI mode
+
+EIGER 9M (and 16M) have function to use 4M ROI. To enable 4M ROI,
+```python
+import eigerclient
+e = eigerclient.DEigerClient(host=eiger_host)
+e.setDetectorConfig("roi_mode", "4M")
+```
+The beam center coordinate is not automatically shifted. Need to subtract 511 (one panel plus gap) from beam center y (slow). To disable ROI mode, call `e.setDetectorConfig("roi_mode", "disabled")`.
+
+
 ## Updating pixel mask
 Reference: [EIGER User Manual](https://www.dectris.com/support/manuals-docs/eiger-r-for-laboratory/eiger-r-4m?file=files/content/docs/support/manuals_and_documentation/EIGER/detector_manual/UserManual_EIGER.pdf)
 
