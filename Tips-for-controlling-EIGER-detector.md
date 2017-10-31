@@ -1,0 +1,21 @@
+## Updating pixel mask
+Reference: [EIGER User Manual](https://www.dectris.com/support/manuals-docs/eiger-r-for-laboratory/eiger-r-4m?file=files/content/docs/support/manuals_and_documentation/EIGER/detector_manual/UserManual_EIGER.pdf)
+
+We updated pixel\_mask when hot pixels were accidentally made (by very intense X-ray).
+
+### Get current pixel\_mask
+```python
+import eigerclient
+import numpy
+from base64 import b64decode
+e = eigerclient.DEigerClient(host=eiger_host)
+tmp = e.detectorConfig("pixel_mask")
+pm = numpy.fromstring(b64decode(tmp["value"]["data"]), dtype=tmp["value"]["type"]).reshape(tmp["value"]["shape"])
+```
+This `pm` is pixel\_mask which is equivalent to what is stored in master.h5:
+```python
+import h5py
+h = h5py.File("foo_master.h5", "r")
+pm_in_h5 = h["/entry/instrument/detector/detectorSpecific/pixel_mask"][:]
+print numpy.all(pm==pm_in_h5) # True
+```
