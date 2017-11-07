@@ -51,3 +51,22 @@ new_conf = {
 e.setDetectorConfig("pixel_mask", new_conf)
 ```
 After this, pixel\_mask is kept on EIGER system. It was kept after rebooting DCU. Probably firmware update will revert this.
+
+## Downloading DCU logs
+May be helpful when reporting issues to DECTRIS.
+```sh
+#!/bin/sh
+host= # give address of EIGER DCU
+wd=eiger_logs_`date "+%y%m%d_%H%M%S"`
+mkdir $wd
+cd $wd
+
+wget -i - <<+
+http://$host/logs/filewriter_api.log
+http://$host/logs/monitor_api.log
+http://$host/logs/rest_api.log
+http://$host/logs/rest_documentation.log
+http://$host/logs/stream_api.log
+http://$host/logs/sysctrl.log
++
+```
