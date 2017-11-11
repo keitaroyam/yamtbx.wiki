@@ -52,6 +52,48 @@ e.setDetectorConfig("pixel_mask", new_conf)
 ```
 After this, pixel\_mask is kept on EIGER system. It was kept after rebooting DCU. Probably firmware update will revert this.
 
+### Pseudo-ROI mode (trick)
+If you are only interested in the central panels, masking other panels can reduce the file size (due to bslz4 compression). This trick seems to work, but use it with care.
+
+```python
+import eigerclient
+import json
+import numpy
+import time
+from base64 import b64encode, b64decode
+import cPickle as pickle
+import os
+
+e = eigerclient.DEigerClient(host=eiger_host)
+tmp = e.detectorConfig("pixel_mask")
+
+pm = numpy.fromstring(b64decode(tmp["value"]["data"]), dtype=tmp["value"]["type"]).reshape(tmp["value"]["shape"])
+pklout = time.strftime("pixel_mask_%y%m%d_%H%M%S.pkl")
+pickle.dump(pm, open(pklout, "w"), -1) # save backup
+
+val = 2 # 1 (gap) does not work.
+nt,nb = 2,2 # number of upper/lower panels to be masked
+nl,nr = 1,1 # number of left/right-most panels to be masked
+
+if nt>0: pm[0:551*nt,:] |= val
+if nb>0: pm[-551*nb:-1,:] |= val
+if nl>0: pm[:,0:1040*nl] |= val
+if nr>0: pm[:,-1040*nr:-1] |= val
+
+pickle.dump(pm, open(os.path.splitext(pklinout)[0]+"_masked.pkl", "w"), -1) # backup
+
+new_conf = {
+'__darray__': (1,0,0),
+'type': pm.dtype.str,
+'shape': pm.shape,
+'filters': ['base64'],
+'data': b64encode(pm.data) }
+
+print e.setDetectorConfig("pixel_mask", new_conf)
+
+
+```
+
 ## Downloading DCU logs
 May be helpful when reporting issues to DECTRIS.
 ```sh
