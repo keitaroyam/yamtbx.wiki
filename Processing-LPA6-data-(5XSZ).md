@@ -54,7 +54,7 @@ Next, several clustering procedures were tested including BLEND, CC of intensity
      3.20       50595    1582      1582      100.0%     356.5%    888.4%    50595    0.68    362.2%    58.8*     6    0.382    1389
     total      334825   10233     10242       99.9%      56.0%     82.9%   334824    6.24     56.8%    99.0*    12*   0.706    8469
 ```
-This result was produced by the following comand:
+This result was produced by the following command:
 ```
 #!/bin/sh
 # settings
