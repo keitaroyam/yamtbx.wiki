@@ -3,6 +3,7 @@ KAMO is a pipeline for processing multiple small-wedge datasets.
 The documentation is here: [Japanese](https://github.com/keitaroyam/yamtbx/blob/master/doc/kamo-ja.md) / [English](https://github.com/keitaroyam/yamtbx/blob/master/doc/kamo-en.md).
 
 ## Processing examples
+* [AtDTX14 (5Y50)](Processing-AtDTX14-data-(5Y50)) (Miyauchi _et al._, 2017, _ Nature Communications_)
 * [TPT (5Y78 & 5Y79)](Processing-TPT-data-(5Y78-&-5Y79)) (Lee _et al._, 2017, _Nature Plants_)
 * [ETBR+bosentan (5XPR)](Processing-ETBR-bonsentan-data-(5XPR)) (Shihoya _et al._, 2017, _NSMB_)
 * [LPA<sub>6</sub> (5XSZ)](Processing-LPA6-data-(5XSZ)) (Taniguchi _et al._, 2017, _Nature_)
