@@ -5,9 +5,15 @@ The following describes how OX2R datasets can be processed using KAMO (documenta
 
 ## Raw data
 * Will be available soon
-* MX225HS CCD detector (2x2 binning), mostly 10×8 μm<sup>2</sup> beam, 1 Å wavelength
-* 1, 2, 3, 4, 5, or 6°/dataset (mostly 3°), mostly 1°/frame (shuttered collection without 4 exceptions)
-* 805 datasets (but one lost) collected manually from 62 cryoloops
+* MX225HS CCD detector (2x2 binning), 1 Å wavelength
+* Manually collected data
+  * 466 datasets (but one lost) from 36 pins
+  * 10×8 μm<sup>2</sup> beam
+  * 1, 2, 3, 4, or 6°/dataset (mostly 3°), mostly 1°/frame (2°/frame when 2°/dataset), shuttered collection
+* Automatically collected data (ZOO)
+  * 339 datasets from 26 pins
+  * Mostly 10×8 μm<sup>2</sup> beam (one 5×5, twenty 15×8 μm<sup>2</sup> datasets)
+  * 5 or 6°/dataset, 1°/frame, shuttered collection (without 4 shutterless datasets)
 * <i>C</i>2; a=, b=, c= Å
 
 ## How data were processed in the original paper
