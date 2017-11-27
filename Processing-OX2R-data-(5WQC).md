@@ -11,3 +11,5 @@ The following describes how OX2R datasets can be processed using KAMO (documenta
 * <i>C</i>2; a=, b=, c= Å
 
 ## How data were processed in the original paper
+As this was the first sample for small-wedge data collection at BL32XU, various data collections parameters were tested.
+In original paper, they are all processed and merged (outliers were rejected).
