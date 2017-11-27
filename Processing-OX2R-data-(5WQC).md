@@ -24,7 +24,7 @@ The current version of KAMO skips datasets consisting of single frames. Here 28 
 
 XDS ver. March 1, 2015 was used for processing individual wedges (indexing and integration). In merging XSCALE ver. Jun 17, 2015 (BUILT=20150617) was used.
 
-kamo.multi\_merge was used at 1.90 Å, but finally-selected datasets (in run\_03/) were re-scaled at 1.96 Å.
+kamo.multi\_merge was used at 1.90 Å, but finally-selected datasets (in run\_03/) were re-scaled at 1.96 Å. Following is the final statistics with 631 datasets:
 ```
  SUBSET OF INTENSITY DATA WITH SIGNAL/NOISE >= -3.0 AS FUNCTION OF RESOLUTION
  RESOLUTION     NUMBER OF REFLECTIONS    COMPLETENESS R-FACTOR  R-FACTOR COMPARED I/SIGMA   R-meas  CC(1/2)  Anomal  SigAno   Nano
