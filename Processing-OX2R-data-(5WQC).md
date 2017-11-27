@@ -1,5 +1,7 @@
+The following describes how OX2R datasets can be processed using KAMO (documentation in [Japanese](https://github.com/keitaroyam/yamtbx/blob/master/doc/kamo-ja.md) / [English](https://github.com/keitaroyam/yamtbx/blob/master/doc/kamo-en.md)).
 
-
+## References
+* Original paper
 
 ## Raw data
 * Will be available soon
@@ -7,3 +9,5 @@
 * 1, 2, 3, 4, 5, or 6°/dataset (mostly 3°), mostly 1°/frame (shuttered collection without 4 exceptions)
 * 805 datasets (but one lost) collected manually from 62 cryoloops
 * <i>C</i>2; a=, b=, c= Å
+
+## How data were processed in the original paper
