@@ -20,6 +20,8 @@ The following describes how OX2R datasets can be processed using KAMO (documenta
 As this was the first sample for small-wedge data collection at BL32XU, various data collections parameters were tested.
 In original paper, they are all processed and merged (outliers were rejected).
 
+The current version of KAMO skips datasets consisting of single frames. Here 28 single-frame datasets (2°/frame) included. Unfortunately it is not straightforward to reproduce the original result using current KAMO.
+
 XDS ver. March 1, 2015 was used for processing individual wedges (indexing and integration). In merging XSCALE ver. Jun 17, 2015 (BUILT=20150617) was used.
 
 kamo.multi\_merge was used at 1.90 Å, but finally-selected datasets (in run\_03/) were re-scaled at 1.96 Å.
