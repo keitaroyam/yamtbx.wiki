@@ -5,7 +5,7 @@ The following describes how _A. thaliana_ DTX14 (AtDTX14) datasets can be proces
   * Miyauchi *et al.* (2017) "Structural basis for xenobiotic extrusion by eukaryotic MATE transporter." *Nature Communications* doi: [10.1038/s41467-017-01541-0](https://doi.org/10.1038/s41467-017-01541-0) PDB: [5Y50](http://www.rcsb.org/pdb/explore/explore.do?structureId=5Y50)
 
 ## Raw data
-* Will be available soon
+* Available in [Zenodo](https://zenodo.org/record/1067369). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1067369.svg)](https://doi.org/10.5281/zenodo.1067369) 
 * MX225HS CCD detector (2x2 binning), 10×10 or 18×10 μm<sup>2</sup> beam, 1 Å wavelength
 * 5, 10, or 20°/dataset, 1°/frame (shutterless)
 * 288 and 85 datasets collected automatically (ZOO system) and manually from 10+22 cryoloops
