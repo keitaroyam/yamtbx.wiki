@@ -2,6 +2,7 @@ The following describes how OX2R datasets can be processed using KAMO (documenta
 
 ## References
 * Original paper
+  * Suno *et al.* (2017) "Crystal Structures of Human Orexin 2 Receptor Bound to the Subtype-Selective Antagonist EMPA." *Structure*  doi: [10.1016/j.str.2017.11.005](https://doi.org/10.1016/j.str.2017.11.005) PDB: [5WQC](http://www.rcsb.org/pdb/explore/explore.do?structureId=5WQC)
 
 ## Raw data
 * Will be available soon
@@ -14,7 +15,7 @@ The following describes how OX2R datasets can be processed using KAMO (documenta
   * 339 datasets from 26 pins
   * Mostly 10×8 μm<sup>2</sup> beam (one 5×5, twenty 15×8 μm<sup>2</sup> datasets)
   * 5 or 6°/dataset, 1°/frame, shuttered collection (without 4 shutterless datasets)
-* <i>C</i>2; a=, b=, c= Å
+* <i>C</i>2; a=94.13, b=75.52, c=95.93 Å, β=111.39°
 
 ## How data were processed in the original paper
 As this was the first sample for small-wedge data collection at BL32XU, various data collections parameters were tested.
