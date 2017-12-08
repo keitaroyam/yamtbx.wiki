@@ -5,7 +5,7 @@ The following describes how OX2R datasets can be processed using KAMO (documenta
   * Suno *et al.* (2017) "Crystal Structures of Human Orexin 2 Receptor Bound to the Subtype-Selective Antagonist EMPA." *Structure*  doi: [10.1016/j.str.2017.11.005](https://doi.org/10.1016/j.str.2017.11.005) PDB: [5WQC](http://www.rcsb.org/pdb/explore/explore.do?structureId=5WQC)
 
 ## Raw data
-* Will be available soon
+* Available in [Zenodo](https://zenodo.org/record/1043184). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1043184.svg)](https://doi.org/10.5281/zenodo.1043184)
 * MX225HS CCD detector (2x2 binning), 1 Å wavelength
 * Manually collected data
   * 466 datasets (but one lost) from 36 pins
