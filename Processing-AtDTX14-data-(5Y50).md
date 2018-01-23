@@ -6,6 +6,7 @@ The following describes how _A. thaliana_ DTX14 (AtDTX14) datasets can be proces
 
 ## Raw data
 * Available in [Zenodo](https://zenodo.org/record/1067369). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1067369.svg)](https://doi.org/10.5281/zenodo.1067369) 
+* Collected on BL32XU, SPring-8
 * MX225HS CCD detector (2x2 binning), 10×10 or 18×10 μm<sup>2</sup> beam, 1 Å wavelength
 * 5, 10, or 20°/dataset, 1°/frame (shutterless)
 * 288 and 85 datasets collected automatically (ZOO system) and manually from 10+22 cryoloops
