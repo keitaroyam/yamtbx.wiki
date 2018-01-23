@@ -6,6 +6,7 @@ The following describes how OX2R datasets can be processed using KAMO (documenta
 
 ## Raw data
 * Available in [Zenodo](https://zenodo.org/record/1043184). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1043184.svg)](https://doi.org/10.5281/zenodo.1043184)
+* Collected on BL32XU, SPring-8
 * MX225HS CCD detector (2x2 binning), 1 Å wavelength
 * Manually collected data
   * 466 datasets (but one lost) from 36 pins
