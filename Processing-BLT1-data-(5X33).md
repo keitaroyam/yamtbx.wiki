@@ -6,6 +6,7 @@ The following describes how BLT1 datasets can be processed using KAMO (documenta
 
 ## Raw data
 * Available in [Zenodo](https://zenodo.org/record/1067922). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1067922.svg)](https://doi.org/10.5281/zenodo.1067922) 
+* Collected on BL32XU, SPring-8
 * EIGER X 9M, 5×5 μm<sup>2</sup> beam, 1 Å wavelength
 * 2.5°/dataset, 0.5°/frame (shutterless)
 * 1296 datasets collected manually from 14 cryoloops
