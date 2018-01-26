@@ -32,7 +32,7 @@ Hierarchical clustering was performed using CC at 2.5 Å (5Y78) or BLEND (5Y79) 
 
 Following is the the tables in XSCALE.LP that was used for structure analyses.
 
-5Y78:
+5Y78 (319 datasets merged):
 ```
  SUBSET OF INTENSITY DATA WITH SIGNAL/NOISE >= -3.0 AS FUNCTION OF RESOLUTION
  RESOLUTION     NUMBER OF REFLECTIONS    COMPLETENESS R-FACTOR  R-FACTOR COMPARED I/SIGMA   R-meas  CC(1/2)  Anomal  SigAno   Nano
@@ -51,7 +51,7 @@ Following is the the tables in XSCALE.LP that was used for structure analyses.
 ```
 Note that R=-99.9% and I/SIGMA=-99.00 seem to happen in XDS when R value became negative whatever I/SIGMA value actually is. The actual stats can be calculated for example phenix.merging\_statistics (cannot use the same binning though).
 
-5Y79:
+5Y79 (199 datasets merged):
 ```
  SUBSET OF INTENSITY DATA WITH SIGNAL/NOISE >= -3.0 AS FUNCTION OF RESOLUTION
  RESOLUTION     NUMBER OF REFLECTIONS    COMPLETENESS R-FACTOR  R-FACTOR COMPARED I/SIGMA   R-meas  CC(1/2)  Anomal  SigAno   Nano
