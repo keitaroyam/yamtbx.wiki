@@ -68,7 +68,7 @@ kamo.multi_merge \
         xscale.use_tmpdir_if_available=${use_ramdisk} \
         batch.engine=sge batch.par_run=merging batch.nproc_each=8 nproc=8 batch.sge_pe_name=par
 ```
-After running this script, the largest cluster was found to have the best statistics. However, the inner-shell R-meas value was a little bit high (blend\_3.5A\_framecc_b/cluster\_0015/run\_03):
+After running this script, the largest cluster was found to have the best statistics. However, the inner-shell R-meas value was a little bit high (blend\_3.5A\_framecc_b/cluster\_0015/run\_03; 14 datasets):
 ```
  SUBSET OF INTENSITY DATA WITH SIGNAL/NOISE >= -3.0 AS FUNCTION OF RESOLUTION
  RESOLUTION     NUMBER OF REFLECTIONS    COMPLETENESS R-FACTOR  R-FACTOR COMPARED I/SIGMA   R-meas  CC(1/2)  Anomal  SigAno   Nano
