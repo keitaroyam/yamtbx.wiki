@@ -9,8 +9,8 @@ The following describes how duodenal cytochrome _b_ (Dcytb) datasets can be proc
 
 ## Raw data
 * Available in SBGrid Data Bank under [CC0](https://creativecommons.org/share-your-work/public-domain/cc0)
-  * [ID 573](https://data.sbgrid.org/dataset/573/) (substrate-free form, 5ZLE) doi: [10.15785/SBGRID/573](https://doi.org/10.15785/SBGRID/511)
-  * [ID 574](https://data.sbgrid.org/dataset/574/) (complex with Zn and ascorbate, 5ZLG) doi: [10.15785/SBGRID/574](https://doi.org/10.15785/SBGRID/512)
+  * [ID 573](https://data.sbgrid.org/dataset/573/) (substrate-free form, 5ZLE) doi: [10.15785/SBGRID/573](https://doi.org/10.15785/SBGRID/573)
+  * [ID 574](https://data.sbgrid.org/dataset/574/) (complex with Zn and ascorbate, 5ZLG) doi: [10.15785/SBGRID/574](https://doi.org/10.15785/SBGRID/574)
 * Collected on BL32XU, SPring-8 using 1 Å wavelength
 
 
