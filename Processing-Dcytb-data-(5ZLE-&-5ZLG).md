@@ -2,7 +2,7 @@ The following describes how duodenal cytochrome _b_ (Dcytb) datasets can be proc
 
 ## References
 * Original paper
-  * Ganasen *et al.* (2018) "Structural basis for promotion of duodenal iron absorption by enteric ferric reductase with ascorbate." * Communications Biologyvolume* doi: [10.1038/s42003-018-0121-8](https://doi.org/10.1038/s42003-018-0121-8)
+  * Ganasen *et al.* (2018) "Structural basis for promotion of duodenal iron absorption by enteric ferric reductase with ascorbate." *Communications Biology* doi: [10.1038/s42003-018-0121-8](https://doi.org/10.1038/s42003-018-0121-8)
 * Structures described here
   * substrate-free form at XX Å [PDB: 5ZLE](http://www.rcsb.org/pdb/explore/explore.do?structureId=5ZLE)
   * complex with Zn and ascorbate at XX Å [PDB: 5ZLG](http://www.rcsb.org/pdb/explore/explore.do?structureId=5ZLG)
