@@ -309,3 +309,9 @@ Original json data look like:
     }
 }
 ```
+
+For example `metadata["Stage"]["AlphaTilt"]` encodes alpha tilt angle in radians, `metadata[“CustomProperties”][“Detectors[BM-Ceta].TimeStamp"]["value"]` encodes time stamp in microseconds.
+
+Image data is stored in /Data/Image/\*/Data as 3D integer array.
+
+For data processing with DIALS, please use [this format file](https://github.com/keitaroyam/yamtbx/blob/master/dxtbx_formats/FormatEMD.py).
