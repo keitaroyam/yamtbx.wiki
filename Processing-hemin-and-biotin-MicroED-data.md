@@ -20,13 +20,13 @@ See also [here](https://dials.github.io/documentation/tutorials/dials_for_ed.htm
 ### 1. Generate mask
 It is recommended to make a beam stop mask. You can draw polygon on the dials.image_viewer window. Here is the parameters I used. Unfortunately biotin data include several binning modes, so I created a mask using 1x1 binning mode and divided the numbers by 2 or 4 for others.
 ```sh
-dials.import ../Camera_Nano_Ceta_2044_850_mm.emd output.datablock=imported_1x1.expt
+dials.import ../Camera_Nano_Ceta_2044_850_mm.emd output.experiments=imported_1x1.expt
 dials.generate_mask imported_1x1.expt use_trusted_range=false output.mask=1x1.mask untrusted.polygon="0 1925 1889 1925 1983 1883 2089 1867 2249 1883 2345 1945 2611 2015 2611 2037 2425 2089 2347 2107 2293 2141 2265 2165 2091 2195 2003 2181 1913 2139 1881 2129 0 2129 0 1925"
 
-dials.import ../Camera_Nano_Ceta_2143_850_mm.emd output.datablock=imported_2x2.expt
+dials.import ../Camera_Nano_Ceta_2143_850_mm.emd output.experiments=imported_2x2.expt
 dials.generate_mask imported_2x2.expt use_trusted_range=false output.mask=2x2.mask untrusted.polygon="0 962 944 962 991 941 1044 933 1124 941 1172 972 1305 1007 1305 1018 1212 1044 1173 1053 1146 1070 1132 1082 1045 1097 1001 1090 956 1069 940 1064 0 1064 0 962"
 
-dials.import ../Camera_Nano_Ceta_2130_850_mm.emd output.datablock=imported_4x4.expt
+dials.import ../Camera_Nano_Ceta_2130_850_mm.emd output.experiments=imported_4x4.expt
 dials.generate_mask imported_4x4.expt use_trusted_range=false output.mask=4x4.mask untrusted.polygon="0 481 472 481 495 470 522 466 562 470 586 486 652 503 652 509 606 522 586 526 573 535 566 541 522 548 500 545 478 534 470 532 0 532 0 481"
 ```
 
