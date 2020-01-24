@@ -31,7 +31,7 @@ dials.generate_mask imported_4x4.expt use_trusted_range=false output.mask=4x4.ma
 ```
 
 ### 2. Indexing and integration
-Here is the script to process all datasets:
+Here is the script to process all datasets (assuming you have \*.emd files in the same directory):
 ```sh
 for n in 2044 2122 2130 2143 2149 2154 2200 2215 2218 2229 2237 2249 2256 2308 2315 2317
 do
@@ -60,7 +60,7 @@ dials.export ../integrated.expt ../integrated.refl  format=xds_ascii
 # env NSLOTS=4 sh dials_$n/run.sh
 done
 ```
-If you don't use `qsub`, remove lines starting `qsub` and `+`, and replace `\$NSLOTS` with the number of CPU cores and `\$` with `$`.
+If you don't use `qsub`, read the comment lines (starting with #) above.
 
 Here is valid\_ranges.txt where images with a constant rotation speed (this is told when importing data):
 ```
