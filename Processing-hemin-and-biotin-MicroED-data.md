@@ -41,7 +41,8 @@ do
  echo $f, $vr, $bin
 
  mkdir dials_$n
- qsub -S /bin/bash -V -wd $PWD/dials_$n -j y -pe smp 4 <<+
+ cat <<+ > dials_$n/run.sh
+cd $PWD/dials_$n
 dials.import ../Camera_Nano_Ceta_${n}_850_mm.emd geometry.detector.panel.origin=-29.43864,28.53116,-793.52 goniometer.axes=0,1,0 image_range=$vr mask=../mask/${bin}x${bin}.mask
 DXTBX_EMD_OFFSET=200 dials.find_spots nproc=\$NSLOTS threshold.dispersion.global_threshold=200  d_max=8 imported.expt
 dials.search_beam_position imported.expt strong.refl nproc=\$NSLOTS
@@ -54,6 +55,9 @@ mkdir exported
 cd exported
 dials.export ../integrated.expt ../integrated.refl  format=xds_ascii
 +
+ qsub -S /bin/bash -V -wd $PWD/dials_$n -j y -pe smp 4 dials_$n/run.sh
+# If you want to run locally (do not have qsub), remove a line above and uncomment the next line:
+# env NSLOTS=4 sh dials_$n/run.sh
 done
 ```
 If you don't use `qsub`, remove lines starting `qsub` and `+`, and replace `\$NSLOTS` with the number of CPU cores and `\$` with `$`.
