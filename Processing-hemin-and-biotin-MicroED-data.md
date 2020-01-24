@@ -1,6 +1,6 @@
 ## Raw data
 * Available in [Zenodo](https://zenodo.org/record/3366892). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3366892.svg)](https://doi.org/10.5281/zenodo.3366892)
-* Collected on Talos Arctica G2 (200 kV)
+* Collected on [Talos Arctica G2](https://structure.m.u-tokyo.ac.jp/emfacility/facility.html#Talos) (200 kV)
 * Ceta (indirect CMOS) detector
 * Images collected using Velox software (.emd format)
 * Stage tilt controlled using SerialEM
