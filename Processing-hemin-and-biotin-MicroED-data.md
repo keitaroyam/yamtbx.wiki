@@ -14,6 +14,8 @@ dxtbx.install_format -g FormatEMD.py
 ```
 Specify `-u` instead of `-g` if you do not have permission to DIALS installation directory.
 
+**Attention:** There was a bug in oscillation width calculation in FormatEMD.py, which was fixed in Feb 20, 2020. Please update if using old one.
+
 See also [here](https://dials.github.io/documentation/tutorials/dials_for_ed.html) for the tips for electron diffraction data processing.
 
 ## Processing biotin data using DIALS+KAMO
@@ -117,32 +119,41 @@ It should say:
 Making groups from 14 results
 
 [ 1] 12 members:
- Averaged P1 Cell= 5.17 10.25 20.74 90.00 90.00 90.00
+ Averaged P1 Cell= 5.17 10.26 20.73 90.00 90.00 90.00
  Possible symmetries:
    freq symmetry     a      b      c     alpha  beta   gamma reindex
-      0 P 1          5.17  10.25  20.74  90.00  90.00  90.00 a,b,c
-      0 P 1 2 1      5.17  10.25  20.74  90.00  90.00  90.00 a,b,c
-      0 P 1 2 1     10.25   5.17  20.74  90.00  90.00  90.00 b,-a,c
-      0 P 1 2 1      5.17  20.74  10.25  90.00  90.00  90.00 a,-c,b
-     12 P 2 2 2      5.17  10.25  20.74  90.00  90.00  90.00 a,b,c
+      0 P 1          5.17  10.26  20.73  90.00  90.00  90.00 a,b,c
+      0 P 1 2 1      5.17  10.26  20.73  90.00  90.00  90.00 a,b,c
+      0 P 1 2 1     10.26   5.17  20.73  90.00  90.00  90.00 b,-a,c
+      0 P 1 2 1      5.17  20.73  10.26  90.00  90.00  90.00 a,-c,b
+     12 P 2 2 2      5.17  10.26  20.73  90.00  90.00  90.00 a,b,c
 
-[ 2] 2 members:
- Averaged P1 Cell= 4.44 7.24 7.72 90.00 90.00 90.00
+[ 2] 1 members:
+ Averaged P1 Cell= 4.44 7.23 23.16 90.00 90.00 90.00
  Possible symmetries:
    freq symmetry     a      b      c     alpha  beta   gamma reindex
-      0 P 1          4.44   7.24   7.72  90.00  90.00  90.00 a,b,c
-      0 P 1 2 1      4.44   7.24   7.72  90.00  90.00  90.00 a,b,c
-      0 P 1 2 1      4.44   7.72   7.24  90.00  90.00  90.00 a,-c,b
-      0 P 1 2 1      7.24   4.44   7.72  90.00  90.00  90.00 b,-a,c
-      0 C 1 2 1     10.58  10.58   4.44  90.00  90.00  93.63 b-c,b+c,a
-      0 C 1 2 1     10.58  10.58   4.44  90.00  90.00  86.37 b+c,-b+c,a
-      2 P 2 2 2      4.44   7.24   7.72  90.00  90.00  90.00 a,b,c
-      0 C 2 2 2     10.58  10.58   4.44  90.00  90.00  86.37 b+c,-b+c,a
-      0 P 4          7.24   7.72   4.44  90.00  90.00  90.00 b,c,a
-      0 P 4 2 2      7.24   7.72   4.44  90.00  90.00  90.00 b,c,a
+      0 P 1          4.44   7.23  23.16  90.00  90.00  90.00 a,b,c
+      0 P 1 2 1      4.44   7.23  23.16  90.00  90.00  90.00 a,b,c
+      0 P 1 2 1      7.23   4.44  23.16  90.00  90.00  90.00 b,-a,c
+      0 P 1 2 1      4.44  23.16   7.23  90.00  90.00  90.00 a,-c,b
+      1 P 2 2 2      4.44   7.23  23.16  90.00  90.00  90.00 a,b,c
 
+[ 3] 1 members:
+ Averaged P1 Cell= 4.41 7.26 7.69 90.00 90.00 90.00
+ Possible symmetries:
+   freq symmetry     a      b      c     alpha  beta   gamma reindex
+      0 P 1          4.41   7.26   7.69  90.00  90.00  90.00 a,b,c
+      0 P 1 2 1      4.41   7.26   7.69  90.00  90.00  90.00 a,b,c
+      0 P 1 2 1      4.41   7.69   7.26  90.00  90.00  90.00 a,-c,b
+      0 P 1 2 1      7.26   4.41   7.69  90.00  90.00  90.00 b,-a,c
+      0 C 1 2 1     10.58  10.58   4.41  90.00  90.00  93.27 b-c,b+c,a
+      0 C 1 2 1     10.58  10.58   4.41  90.00  90.00  86.73 b+c,-b+c,a
+      1 P 2 2 2      4.41   7.26   7.69  90.00  90.00  90.00 a,b,c
+      0 C 2 2 2     10.58  10.58   4.41  90.00  90.00  86.73 b+c,-b+c,a
+      0 P 4          7.26   7.69   4.41  90.00  90.00  90.00 b,c,a
+      0 P 4 2 2      7.26   7.69   4.41  90.00  90.00  90.00 b,c,a
 
-Input group number [1..2]: 1
+Input group number [1..3]: 1
 Input symmetry number [0..4]: 4
 ```
 Then go to merge_tst1/ directory and edit `merge_blend.sh`. Let us try `dmin=0.85` and `xscale.degrees_per_batch=1` (by default they are 2.8 and None, respectively).
@@ -150,28 +161,28 @@ Then go to merge_tst1/ directory and edit `merge_blend.sh`. Let us try `dmin=0.8
 When finished, open `blend_0.85A_framecc_b+B/report.html` with browser. The largest cluster (that is all data, but two datasets were rejected in merging) looked good.
 ```
  SPACE_GROUP_NUMBER=   16
- UNIT_CELL_CONSTANTS=     5.17    10.21    20.75  90.000  90.000  90.000
+ UNIT_CELL_CONSTANTS=     5.17    10.26    20.74  90.000  90.000  90.000
 
  SUBSET OF INTENSITY DATA WITH SIGNAL/NOISE >= -3.0 AS FUNCTION OF RESOLUTION
  RESOLUTION     NUMBER OF REFLECTIONS    COMPLETENESS R-FACTOR  R-FACTOR COMPARED I/SIGMA   R-meas  CC(1/2)  Anomal  SigAno   Nano
    LIMIT     OBSERVED  UNIQUE  POSSIBLE     OF DATA   observed  expected                                      Corr
 
-     2.55         593      54        58       93.1%       5.5%      4.2%      593   56.85      5.8%    99.9*    44    1.661      14
-     1.80        1448      88        89       98.9%      12.5%      8.5%     1448   38.37     12.9%    99.6*    -7    1.138      45
-     1.47        1908     106       106      100.0%      19.0%     16.4%     1908   23.25     19.6%    99.4*   -16    0.933      61
-     1.27        2219     122       122      100.0%      33.7%     35.4%     2219   10.97     34.7%    97.2*   -14    0.963      73
-     1.14        2674     135       135      100.0%      43.1%     50.0%     2674    8.69     44.2%    96.1*   -15    0.733      92
-     1.04        2608     131       131      100.0%      53.6%     77.0%     2608    5.81     55.0%    94.6*   -14    0.571      95
-     0.96        3549     175       175      100.0%      91.7%    152.4%     3549    3.04     94.1%    90.0*   -16    0.484     117
-     0.90        3340     166       166      100.0%     175.1%    321.8%     3340    1.53    179.7%    62.9*    11    0.511     125
-     0.85        3166     158       158      100.0%     305.6%    594.7%     3166    0.96    313.5%    52.4*    -4    0.445     112
-    total       21505    1135      1140       99.6%      46.9%     70.7%    21505   11.56     48.2%    99.1*    -8    0.673     734
+     2.55         619      54        58       93.1%       6.0%      4.5%      619   53.69      6.3%    99.9*    43    1.963      14
+     1.80        1522      89        89      100.0%      12.7%      9.0%     1522   35.69     13.1%    99.7*   -15    1.166      45
+     1.47        2006     106       106      100.0%      20.1%     17.2%     2006   22.34     20.7%    99.5*     4    1.051      61
+     1.27        2396     126       126      100.0%      35.7%     38.5%     2396   10.32     36.7%    97.8*    -3    0.781      76
+     1.14        2745     133       133      100.0%      44.5%     54.0%     2745    8.33     45.7%    94.7*   -24    0.725      90
+     1.04        2769     135       135      100.0%      57.2%     84.4%     2769    5.56     58.6%    95.2*   -25    0.567      96
+     0.96        3658     172       172      100.0%     103.4%    177.3%     3658    2.78    106.0%    89.2*   -18    0.459     118
+     0.90        3450     166       166      100.0%     193.7%    361.5%     3450    1.38    198.5%    61.4*    -4    0.482     123
+     0.85        3378     163       163      100.0%     403.1%    755.6%     3378    0.85    413.2%    50.8*    -8    0.431     116
+    total       22543    1144      1148       99.7%      51.1%     78.0%    22543   10.88     52.4%    99.1*    -9    0.658     739
 
 Anisotropy:
 direction B_eigen Resol(CC1/2=0.5)
-       a*    4.11 0.70
-       c*    0.75 0.91
-       b*    2.10 0.97
+       a*    4.14 0.39
+       c*    0.71 0.97
+       b*    2.32 1.01
 ```
 
 Try structure determination and refinement. If you want to use shelx, `yamtbx/dataproc/xds/command_line/xds2shelx.py` can convert xscale.hkl to shelx format and prepare input files.
