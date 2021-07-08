@@ -185,4 +185,8 @@ direction B_eigen Resol(CC1/2=0.5)
        b*    2.32 1.01
 ```
 
-Try structure determination and refinement. If you want to use shelx, `yamtbx/dataproc/xds/command_line/xds2shelx.py` can convert xscale.hkl to shelx format and prepare input files.
+Try structure determination and refinement. If you want to use shelx, `yamtbx/dataproc/xds/command_line/xds2shelx.py` can convert xscale.hkl to shelx format and prepare input files. For example,
+```sh
+yamtbx.python -myamtbx.dataproc.xds.command_line.xds2shelx xscale.hkl
+```
+Then you will find shelx/xscale.ins.
