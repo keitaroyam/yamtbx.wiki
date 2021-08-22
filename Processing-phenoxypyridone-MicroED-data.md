@@ -87,6 +87,7 @@ kamo.multi_merge \
         batch.engine=sge batch.par_run=merging batch.nproc_each=8 nproc=8 batch.sge_pe_name=smp
 ```
 
+In the largest cluster (16 crystals):
 ```
  SPACE_GROUP_NUMBER=    3
  UNIT_CELL_CONSTANTS=    10.89     4.45    21.28  90.000 100.214  90.000
